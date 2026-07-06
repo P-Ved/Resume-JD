@@ -1,0 +1,18 @@
+AI Backend Intern
+
+We are looking for an AI Backend Intern to build intelligent matching workflows for resumes and job descriptions. The candidate should be comfortable with Python, FastAPI, REST APIs, SQL, Git, and machine learning libraries.
+
+Required Skills
+Python, FastAPI, SQL, scikit-learn, Pandas, NLP, REST API, Git
+
+Preferred Skills
+Docker, AWS, React, Sentence Transformers, GitHub Actions, spaCy
+
+Experience
+1+ years of hands-on project or internship experience with backend APIs or applied AI systems.
+
+Education
+Bachelor's degree in Computer Science, Data Science, or a related technical field.
+
+Responsibilities
+Build API endpoints, parse PDF and DOCX documents, extract structured skills, calculate match scores, and present explainable recommendations for improving resumes.

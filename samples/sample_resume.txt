@@ -1,0 +1,23 @@
+Priya Sharma
+priya.sharma@example.com
++91 98765 43210
+
+Professional Summary
+AI-focused Python developer with 3 years of experience building data products, REST APIs, and machine learning workflows. Strong background in FastAPI, SQL, scikit-learn, pandas, Docker, Git, and cloud deployment.
+
+Skills
+Python, FastAPI, REST API, SQL, PostgreSQL, Pandas, NumPy, scikit-learn, NLP, Sentence Transformers, React, Git, Docker, AWS, GitHub Actions, Agile, Communication
+
+Experience
+Software Engineer, Data Products - BrightData Labs
+Built FastAPI services for resume parsing and candidate ranking used by recruiting teams. Improved matching precision by 18% using TF-IDF, embeddings, and structured skill extraction.
+
+Projects
+Resume Screening Assistant: Built a Vite React and FastAPI app that extracts resume data, scores skill overlap, and displays hiring recommendations.
+Cloud ML Deployment: Containerized a model inference service with Docker and deployed it on AWS.
+
+Education
+B.Tech in Computer Science, National Institute of Technology
+
+Certifications
+AWS Certified Cloud Practitioner
